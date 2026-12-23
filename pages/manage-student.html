@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Students</title>
+    <link rel="stylesheet" href="css/manage-student.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Manage Student Details</h1>
+
+        <a href="../index.html" class="back-btn">
+            Back to Dashboard
+        </a>
+
+        <h2>Student List</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search by name or register number..."
+        >
+
+        <p id="count">Total Students: 0</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Register Number</th>
+                        <th>Department</th>
+                        <th>Email</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                </tbody>
+            </table>
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="../js/manage-student.js"></script>
+
+</body>
+</html>
